@@ -1,12 +1,10 @@
 name: AndroidTest
 
-on:
-  push :
-    branches : [ master ]
+on: push
 
 jobs:
   test-feature:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout code
